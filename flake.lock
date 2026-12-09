@@ -243,18 +243,18 @@
       },
       "locked": {
         "dir": "tools/nix",
-        "lastModified": 1795623383,
-        "narHash": "sha256-05zYrLfm1TCCn4ZgSlVjyojJwuu40y6dgh451/1mq3I=",
+        "lastModified": 1796730488,
+        "narHash": "sha256-ON0eZJVKcqm/RCn0UrDinmUEblwd2DGwAleK6ZLee6Y=",
         "owner": "software-mansion",
         "repo": "smelter",
-        "rev": "9211c89888a1b2302c2849db23a22c6be5160b53",
+        "rev": "5beca7ebe1e984bc761c72b283c4a570c0cf8d1b",
         "type": "github"
       },
       "original": {
         "dir": "tools/nix",
         "owner": "software-mansion",
         "repo": "smelter",
-        "rev": "9211c89888a1b2302c2849db23a22c6be5160b53",
+        "rev": "5beca7ebe1e984bc761c72b283c4a570c0cf8d1b",
         "type": "github"
       }
     },
