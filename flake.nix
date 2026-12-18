@@ -1,10 +1,10 @@
 {
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    # Smelter compositor binary, built from source at commit 5beca7eb, the same
-    # commit as the build smelter-node 0.5.0-rc.2 downloads.
+    # Smelter compositor binary, built from source at commit 83eeb687 (v0.7.0), the same
+    # commit as the build smelter-node 0.5.0 downloads.
     # The flake lives in the tools/nix subdirectory of the repo.
-    smelter.url = "github:software-mansion/smelter/5beca7ebe1e984bc761c72b283c4a570c0cf8d1b?dir=tools/nix";
+    smelter.url = "github:software-mansion/smelter/83eeb687bda41ca09c0c5753eacb2bae36d1a17f?dir=tools/nix";
   };
 
   outputs = inputs@{ flake-parts, ... }:
@@ -12,7 +12,7 @@
       systems = [ "x86_64-linux" "aarch64-linux" "aarch64-darwin" "x86_64-darwin" ];
       perSystem = { config, self', inputs', pkgs, system, lib, ... }:
         let
-          # Smelter compositor binary built from commit 5beca7eb (tools/nix flake).
+          # Smelter compositor binary built from commit 83eeb687 (tools/nix flake).
           # @swmansion/smelter-node uses SMELTER_PATH instead of downloading a
           # prebuilt binary when it is set — see the devShell shellHook below.
           smelter = inputs'.smelter.packages.default;

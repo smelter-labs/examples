@@ -15,11 +15,11 @@ importers:
         specifier: ^7.1.5
         version: 7.2.0(react-router@7.5.2(react-dom@18.3.1(react@18.3.1))(react@18.3.1))(typescript@5.7.3)
       '@swmansion/smelter':
-        specifier: 0.5.0-rc.0
-        version: 0.5.0-rc.0(react@18.3.1)
+        specifier: 0.5.0
+        version: 0.5.0(react@18.3.1)
       '@swmansion/smelter-web-wasm':
-        specifier: 0.5.0-rc.0
-        version: 0.5.0-rc.0(@swmansion/smelter@0.5.0-rc.0(react@18.3.1))(react@18.3.1)
+        specifier: 0.5.0
+        version: 0.5.0(@swmansion/smelter@0.5.0(react@18.3.1))(react@18.3.1)
       isbot:
         specifier: ^5.1.17
         version: 5.1.23
@@ -946,24 +946,24 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@swmansion/smelter-browser-render@0.5.0-rc.0':
-    resolution: {integrity: sha512-a1VJZPJtpl9QZT5rl3ANFlY/oBSLllef4mDAj2jbmROdpEuBdxNLy70B2hFe2zFZkQFVkj1r4zzcpM8RqO8bqw==}
+  '@swmansion/smelter-browser-render@0.5.0':
+    resolution: {integrity: sha512-JATZhf0l+qydEBnjMdiMeILMlBKFhlARRBHhK3uFiKFlz6oMgQxjN25HUxC48CVSn87eyZ++Ow4EMZoURt6gDw==}
     peerDependencies:
-      '@swmansion/smelter': 0.5.0-rc.0
+      '@swmansion/smelter': ^0.5.0
 
-  '@swmansion/smelter-core@0.5.0-rc.0':
-    resolution: {integrity: sha512-r3V+PVZ++aWXy0TrDO2eCf9KOniGMf6Ti/uIluIaepXsqRybcod2WfJ8oCpdkAxFRjoiAG0rQPewW6O+6EcGTg==}
+  '@swmansion/smelter-core@0.5.0':
+    resolution: {integrity: sha512-oOyfW4KQmyNWCwKsVThoCZw/2cMnzUhY4/f6Y9aXZhC4epVFdPnc/Wo/ZJjHHlPos5ScEHyLwOwlXbE5pKAM8Q==}
     peerDependencies:
-      '@swmansion/smelter': 0.5.0-rc.0
+      '@swmansion/smelter': ^0.5.0
       react: '*'
 
-  '@swmansion/smelter-web-wasm@0.5.0-rc.0':
-    resolution: {integrity: sha512-6ugTztpheGEAUGDF1yOmQPsDb5PeQIp2IRkmtGAhH6DGt7XB95bQ6OwLW2UHCFlQc3+tk8RMFfCT9ksaiEtiUQ==}
+  '@swmansion/smelter-web-wasm@0.5.0':
+    resolution: {integrity: sha512-2i9f5XGC6gN4ifIi1OLyv0Y/Uk/WMIDvXMkhXrMroezjQYI6aUpVOerhTsI1C/qQmFqZ/6FyN71ybDe5fKZ9VQ==}
     peerDependencies:
-      '@swmansion/smelter': 0.5.0-rc.0
+      '@swmansion/smelter': ^0.5.0
 
-  '@swmansion/smelter@0.5.0-rc.0':
-    resolution: {integrity: sha512-lXoisVzniJxBuZ71usuIl0cwXJ2eo2rpo0m0Wj9kZG+d0BHB6/Ov4NyQfiRdqXWH262ElKP2f/1IVRzoee4Kgg==}
+  '@swmansion/smelter@0.5.0':
+    resolution: {integrity: sha512-lKzQ8QQWakje/a0dD5h8fOSBFr9DBvfP541nCrw+zyqs/z5yttaGJAHbRgnbW8JpOTq4YOHxTx+Dm6Id/Ev9CQ==}
     peerDependencies:
       react: '*'
 
@@ -2384,6 +2384,7 @@ packages:
   tsconfck@3.1.5:
     resolution: {integrity: sha512-CLDfGgUp7XPswWnezWwsCRxNmgQjhYq3VXHM0/XIRxhVrKw0M1if9agzryh1QS3nxjCROvV+xWxoJO1YctzzWg==}
     engines: {node: ^18 || >=20}
+    deprecated: unmaintained
     hasBin: true
     peerDependencies:
       typescript: ^5.0.0
@@ -3432,29 +3433,29 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.52.5':
     optional: true
 
-  '@swmansion/smelter-browser-render@0.5.0-rc.0(@swmansion/smelter@0.5.0-rc.0(react@18.3.1))':
+  '@swmansion/smelter-browser-render@0.5.0(@swmansion/smelter@0.5.0(react@18.3.1))':
     dependencies:
-      '@swmansion/smelter': 0.5.0-rc.0(react@18.3.1)
+      '@swmansion/smelter': 0.5.0(react@18.3.1)
 
-  '@swmansion/smelter-core@0.5.0-rc.0(@swmansion/smelter@0.5.0-rc.0(react@18.3.1))(react@18.3.1)':
+  '@swmansion/smelter-core@0.5.0(@swmansion/smelter@0.5.0(react@18.3.1))(react@18.3.1)':
     dependencies:
-      '@swmansion/smelter': 0.5.0-rc.0(react@18.3.1)
+      '@swmansion/smelter': 0.5.0(react@18.3.1)
       react: 18.3.1
       react-reconciler: 0.29.2(react@18.3.1)
 
-  '@swmansion/smelter-web-wasm@0.5.0-rc.0(@swmansion/smelter@0.5.0-rc.0(react@18.3.1))(react@18.3.1)':
+  '@swmansion/smelter-web-wasm@0.5.0(@swmansion/smelter@0.5.0(react@18.3.1))(react@18.3.1)':
     dependencies:
       '@datastructures-js/queue': 4.2.3
-      '@swmansion/smelter': 0.5.0-rc.0(react@18.3.1)
-      '@swmansion/smelter-browser-render': 0.5.0-rc.0(@swmansion/smelter@0.5.0-rc.0(react@18.3.1))
-      '@swmansion/smelter-core': 0.5.0-rc.0(@swmansion/smelter@0.5.0-rc.0(react@18.3.1))(react@18.3.1)
+      '@swmansion/smelter': 0.5.0(react@18.3.1)
+      '@swmansion/smelter-browser-render': 0.5.0(@swmansion/smelter@0.5.0(react@18.3.1))
+      '@swmansion/smelter-core': 0.5.0(@swmansion/smelter@0.5.0(react@18.3.1))(react@18.3.1)
       mp4box: 0.5.3
       path-parser: 6.1.0
       pino: 9.6.0
     transitivePeerDependencies:
       - react
 
-  '@swmansion/smelter@0.5.0-rc.0(react@18.3.1)':
+  '@swmansion/smelter@0.5.0(react@18.3.1)':
     dependencies:
       react: 18.3.1
 
